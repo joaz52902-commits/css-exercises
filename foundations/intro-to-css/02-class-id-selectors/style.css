@@ -1,1 +1,19 @@
-/* Add CSS Styling */
+.class-odds{
+    background-color: rgb(255, 0, 195);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#second-element{
+    color: rgb(0, 0, 255);
+    font-size: 36px;
+}
+
+#third-element{
+    font-size: 24px;
+}
+
+#fourth-element{
+    background-color: rgb(85, 255, 0);
+    font-size: 24px;
+    font-weight: bold;
+}
